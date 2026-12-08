@@ -1,0 +1,132 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "How to use this guide",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/notation.md",
+    "title": "Table of Notation",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/preface.md",
+    "title": "Preface",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Boolean retrieval",
+    "part": "Indexes and matching"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · The term vocabulary and postings lists",
+    "part": "Indexes and matching"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Dictionaries and tolerant retrieval",
+    "part": "Indexes and matching"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Index construction",
+    "part": "Indexes and matching"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Index compression",
+    "part": "Indexes and matching"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Scoring, term weighting and the vector space model",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Computing scores in a complete search system",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Evaluation in information retrieval",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Relevance feedback and query expansion",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · XML retrieval",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Probabilistic information retrieval",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Language models for information retrieval",
+    "part": "Ranking and evaluation"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Text classification and Naive Bayes",
+    "part": "Classification and clustering"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Vector space classification",
+    "part": "Classification and clustering"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Support vector machines and machine learning on documents",
+    "part": "Classification and clustering"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Flat clustering",
+    "part": "Classification and clustering"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Hierarchical clustering",
+    "part": "Classification and clustering"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Matrix decompositions and latent semantic indexing",
+    "part": "Classification and clustering"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Web search basics",
+    "part": "Web search"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Web crawling and indexes",
+    "part": "Web search"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Link analysis",
+    "part": "Web search"
+  },
+  {
+    "file": "chapters/lab-positional.md",
+    "title": "Lab: Exact phrases from token positions",
+    "part": "Runnable labs"
+  },
+  {
+    "file": "chapters/lab-ranking.md",
+    "title": "Lab: Evaluate ranked results",
+    "part": "Runnable labs"
+  }
+]

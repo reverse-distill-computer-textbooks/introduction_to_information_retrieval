@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="245" viewBox="0 0 680 245" role="img" aria-labelledby="title desc">
+<title id="title">Two starts for one phrase</title>
+<desc id="desc">The document moon gate dust moon gate has two adjacent pairs in that order, while moon dust gate has no adjacent pair. Offsets are zero-based.</desc>
+<rect width="680" height="245" rx="18" fill="#f5f7fa"/>
+<g font-family="system-ui,sans-serif" fill="#16334d" font-size="17">
+<text x="30" y="38" font-weight="bold" font-size="22">Phrase: moon gate</text>
+<text x="30" y="111">Doc 0</text><text x="30" y="187">Doc 1</text>
+<g fill="none" stroke="#1d786e" stroke-width="3"><rect x="117" y="80" width="179" height="48" rx="9"/><rect x="389" y="80" width="176" height="48" rx="9"/></g>
+<text x="135" y="111">0 moon</text><text x="226" y="111">1 gate</text><text x="313" y="111">2 dust</text><text x="405" y="111">3 moon</text><text x="494" y="111">4 gate</text>
+<text x="135" y="187">0 moon</text><text x="226" y="187">1 dust</text><text x="313" y="187">2 gate</text>
+<text x="450" y="187" fill="#7c4045">No adjacent pair</text>
+</g></svg>
